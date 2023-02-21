@@ -12,7 +12,7 @@ https://learn.microsoft.com/en-us/visualstudio/ide/create-new-project?view=vs-20
 The official documentation: https://code.visualstudio.com/docs/sourcecontrol/github
 
 ## Initialization and depencies
-1. Initialize the project, the package.json file is created
+1. Initialize the project, the `package.json` file is created
  > ```shell
  > npm init --yes
  > ```
