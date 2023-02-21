@@ -1,4 +1,4 @@
-## Create a project
+## Create a VS Code project
 The official documentation of how to create a project.
 https://learn.microsoft.com/en-us/visualstudio/ide/create-new-project?view=vs-2022
 
