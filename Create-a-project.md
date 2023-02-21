@@ -5,4 +5,4 @@ https://learn.microsoft.com/en-us/visualstudio/ide/create-new-project?view=vs-20
 [ℹ️](https://emojipedia.org/information/) It is not necessary to overcomplicate it. Just create an empty project.
 
 ## Connect version control
-The official documentation: https://code.visualstudio.com/docs/sourcecontrol/github### # # 
+The official documentation: https://code.visualstudio.com/docs/sourcecontrol/github
